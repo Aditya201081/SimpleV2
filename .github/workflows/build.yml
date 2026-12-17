@@ -1,4 +1,4 @@
-name: Build SimpleV2 APK
+name: Build PieV2 APK
 
 on:
   push:
