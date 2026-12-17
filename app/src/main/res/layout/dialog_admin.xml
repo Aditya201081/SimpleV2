@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvSetupStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnGrantPermissions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="1. Grant Call &amp; Contacts Permissions" />
+
+        <Button
+            android:id="@+id/btnSetDefaultDialer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="2. Set as Default Phone App (Required)" />
+
+        <Button
+            android:id="@+id/btnSetDefaultLauncher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="3. Set as Default Home Launcher" />
+
+        <Button
+            android:id="@+id/btnScreenLockSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="4. Open Screen Lock Settings (Set to None)" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="Anti-Misclick Calling Mode"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgCallMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp">
+
+            <RadioButton
+                android:id="@+id/rbCallConfirm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Confirm Popup (Cancel / Call sheet)" />
+
+            <RadioButton
+                android:id="@+id/rbCallHold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Press &amp; Hold 1 Second to Call" />
+
+            <RadioButton
+                android:id="@+id/rbCallInstant"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Instant 1-Tap Call" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="Clock Style (ColorOS 17 x iOS)"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgClockStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <RadioButton
+                android:id="@+id/rbClockFlux"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Flux Glass" />
+
+            <RadioButton
+                android:id="@+id/rbClockStacked"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Stacked Bold (ColorOS 17)" />
+
+            <RadioButton
+                android:id="@+id/rbClockIos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="iOS Clean" />
+        </RadioGroup>
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchRedOne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="Signature Red '1' Clock Accent" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchFavoritesOnly"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="Show Starred / Favorite Contacts Only" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchForceMaxVolume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Auto-Boost Speaker Volume on Calls" />
+
+        <Button
+            android:id="@+id/btnCycleWallpaperTheme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="Switch Built-in Wallpaper Gradient" />
+
+        <Button
+            android:id="@+id/btnPickWallpaper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="Pick Custom Photo Wallpaper" />
+
+        <Button
+            android:id="@+id/btnOpenSystemSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Android System Settings" />
+    </LinearLayout>
+</ScrollView>

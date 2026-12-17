@@ -1,0 +1,1 @@
+-keep class com.simplephone.launcher.telecom.** { *; }

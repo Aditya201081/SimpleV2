@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Simple Phone</string>
+    <string name="slide_to_call">Slide to Call</string>
+    <string name="contacts_title">Contacts</string>
+    <string name="contacts_subtitle_confirm">Tap a name to review</string>
+    <string name="contacts_subtitle_hold">Press &amp; hold 1 sec to call</string>
+    <string name="contacts_subtitle_instant">Tap a name to call</string>
+    <string name="lock_screen_btn">Lock</string>
+    <string name="end_call">End Call</string>
+    <string name="answer_call">Answer</string>
+    <string name="decline_call">Decline</string>
+    <string name="confirm_call">Call</string>
+    <string name="confirm_cancel">Cancel</string>
+    <string name="speaker_always_on">SPEAKERPHONE ON</string>
+    <string name="calling_status">Calling…</string>
+    <string name="incoming_status">Incoming Call</string>
+    <string name="call_ended">Call Ended</string>
+    <string name="unknown_caller">Unknown Caller</string>
+    <string name="no_contacts_hint">No contacts found.
+Tap the lock-screen clock 5 times quickly to open Admin Setup.</string>
+    <string name="setup_needed_banner">Setup Needed · Tap Here</string>
+</resources>

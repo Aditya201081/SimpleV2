@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#070D17</color>
+    <color name="bg_surface">#111B2E</color>
+    <color name="glass_card">#1AFFFFFF</color>
+    <color name="glass_card_stroke">#2EFFFFFF</color>
+    <color name="sheet_bg">#121B2B</color>
+    <color name="accent_green">#22C55E</color>
+    <color name="accent_green_dark">#16A34A</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="accent_red_dark">#DC2626</color>
+    <color name="flux_red_one">#FF3B30</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_85">#D9FFFFFF</color>
+    <color name="white_65">#A6FFFFFF</color>
+    <color name="avatar_bg">#2563EB</color>
+    <color name="speaker_badge_bg">#1B324D</color>
+</resources>
