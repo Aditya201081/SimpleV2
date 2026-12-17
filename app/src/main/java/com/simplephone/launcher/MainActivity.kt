@@ -401,9 +401,7 @@ class MainActivity : AppCompatActivity() {
 
         val timeText = when (style) {
             CLOCK_STACKED -> {
-                val pattern = if (is24h) "HH
-mm" else "hh
-mm"
+     val pattern = if (is24h) "HH\nmm" else "hh\nmm"
                 SimpleDateFormat(pattern, Locale.getDefault()).format(now)
             }
             else -> {
